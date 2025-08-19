@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Md Shahbaz Ansari | Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-..." crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <div class="logo">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200">
+                <title>Md Shahbaz Ansari Logo</title>
+                <desc>A blue and white logo with the stylized initials 'MSA' in a modern font.</desc>
+                <circle cx="100" cy="100" r="90" fill="var(--accent)" />
+                <text x="50%" y="50%" text-anchor="middle" dy=".3em" font-size="50" fill="#fff" font-family="Poppins">MSA</text>
+            </svg>
+        </div>
+        <nav class="navbar">
+            <a href="#home">Home</a>
+            <a href="#projects">Projects</a>
+            <a href="#skills">Skills</a>
+            <a href="#contact">Contact</a>
+            <button class="theme-toggle" onclick="toggleTheme()">Toggle Theme</button>
+        </nav>
+    </header>
+
+
+    <section>
+        <section id="home">
+            <h1>Hi, I'm <span style="color:var(--accent)">Md Shahbaz Ansari</span></h1>
+            <p>A passionate Web Developer skilled in HTML, CSS, and JavaScript</p>
+            <img src="profile pic 2.jpg" alt="Profile Picture" style="margin-top:1rem;width:160px;height:160px;border-radius:50%;border:3px solid var(--accent);" />
+
+            <!-- Strong Bio -->
+            <p style="margin-top:1.5rem; max-width:700px; margin-left:auto; margin-right:auto; font-size:1.1rem; line-height:1.8; color:var(--text-color);">
+                I am a dedicated and detail-oriented web developer with a strong foundation in building responsive, user-friendly websites and applications. With expertise in modern front-end technologies like <strong>HTML, CSS, JavaScript, and React</strong>,
+                as well as back-end experience with <strong>Node.js and MongoDB</strong>, I strive to deliver clean, efficient, and scalable solutions. I am passionate about continuous learning, problem-solving, and transforming innovative ideas into
+                impactful digital experiences.
+            </p>
+        </section>
+
+    </section>
+
+    <section id="projects" class="projects">
+        <h2>Projects</h2>
+        <div class="project-grid">
+            <div class="project-card">
+                <i class="fas fa-user-circle"></i>
+                <h3>Portfolio Website</h3>
+                <p>Personal portfolio to showcase my skills and projects.</p>
+                <div class="project-buttons">
+                    <a href="#">Live Demo</a>
+                    <a href="#">Source Code</a>
+                </div>
+            </div>
+            <div class="project-card">
+                <i class="fas fa-shopping-cart"></i>
+                <h3>E-Commerce Store</h3>
+                <p>A mock e-commerce store with shopping cart functionality.</p>
+                <div class="project-buttons">
+                    <a href="#">Live Demo</a>
+                    <a href="#">Source Code</a>
+                </div>
+            </div>
+            <div class="project-card">
+                <i class="fas fa-chart-line"></i>
+                <h3>Data Dashboard</h3>
+                <p>An interactive dashboard with charts and insights.</p>
+                <div class="project-buttons">
+                    <a href="#">Live Demo</a>
+                    <a href="#">Source Code</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills">
+        <h2>Skills</h2>
+        <div class="skill-grid">
+            <div class="skill-card"><i class="fab fa-html5"></i>
+                <h3>HTML5</h3>
+            </div>
+            <div class="skill-card"><i class="fab fa-css3-alt"></i>
+                <h3>CSS3</h3>
+            </div>
+            <div class="skill-card"><i class="fab fa-js"></i>
+                <h3>JavaScript</h3>
+            </div>
+            <div class="skill-card"><i class="fab fa-react"></i>
+                <h3>React</h3>
+            </div>
+            <div class="skill-card"><i class="fab fa-node"></i>
+                <h3>Node.js</h3>
+            </div>
+            <div class="skill-card"><i class="fas fa-database"></i>
+                <h3>MongoDB</h3>
+            </div>
+            <div class="skill-card"><i class="fab fa-git-alt"></i>
+                <h3>Git</h3>
+            </div>
+            <div class="skill-card"><i class="fab fa-github"></i>
+                <h3>GitHub</h3>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form class="contact-form" id="contact-form">
+            <label for="name">Your Name</label>
+            <input type="text" id="name" name="name" required />
+
+            <label for="email">Your Email</label>
+            <input type="email" id="email" name="email" required />
+
+            <label for="message">Your Message</label>
+            <textarea id="message" name="message" required></textarea>
+
+            <button type="submit">Send Message</button>
+        </form>
+        <div id="form-status"></div>
+    </section>
+    <section id="social-media" class="social-media">
+        <h2>Connect With Me</h2>
+        <a href="#" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+        <a href="#" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+        <a href="#" target="_blank"><i class="fab fa-twitter"></i> X (Twitter)</a>
+        <a href="#" target="_blank"><i class="fab fa-instagram"></i> Instagram</a>
+    </section>
+
+
+    <script>
+        // Get the form and status div
+        const contactForm = document.getElementById('contact-form');
+        const formStatus = document.getElementById('form-status');
+
+        // Listen for form submission
+        contactForm.addEventListener('submit', function(event) {
+            // Prevent the default form submission behavior (page reload)
+            event.preventDefault();
+
+            // Check if the form is valid (required fields are filled)
+            if (contactForm.checkValidity()) {
+                // Display a thank you message
+                formStatus.textContent = "Thank you! Your message has been sent. I'll get back to you shortly.";
+
+                // Clear the form fields after a short delay
+                setTimeout(() => {
+                    contactForm.reset();
+                    formStatus.textContent = '';
+                }, 3000); // Clears the message after 3 seconds
+            }
+        });
+
+        // Function to toggle between light and dark themes
+        function toggleTheme() {
+            // Check if the body has the 'light-theme' class
+            const isLightTheme = document.body.classList.contains('light-theme');
+
+            // Toggle the class
+            document.body.classList.toggle('light-theme');
+
+            // Save the user's preference to localStorage
+            // This allows the theme to persist even if the user closes and reopens the browser
+            localStorage.setItem('theme', isLightTheme ? 'dark' : 'light');
+        }
+
+        // Function to set the initial theme based on localStorage
+        function setInitialTheme() {
+            // Get the stored theme from localStorage
+            const storedTheme = localStorage.getItem('theme');
+
+            // If a theme is stored, apply it. Otherwise, default to dark.
+            if (storedTheme === 'light') {
+                document.body.classList.add('light-theme');
+            }
+        }
+
+        // Call the initial theme function when the page loads
+        setInitialTheme();
+    </script>
+</body>
+
+</html>
